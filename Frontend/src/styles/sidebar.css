@@ -1,0 +1,55 @@
+/* Estilos base para el contenedor */
+nav {
+  background: linear-gradient(135deg, #00c6ff, #0072ff); /* degradado vibrante */
+  border-radius: 0 0 20px 20px;
+  width: 200px;
+  padding: 20px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Lista vertical alineada al centro */
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  
+}
+
+/* Elementos de lista */
+nav ul li {
+  margin: 30px 0;
+  border: solid 1px white;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+/* Enlaces dentro de la lista */
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 12px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efecto hover para los enlaces */
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* Enlace activo (puedes usar con NavLink en vez de Link si deseas agregar clase activa) */
+nav ul li a.active {
+  background-color: rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+}
